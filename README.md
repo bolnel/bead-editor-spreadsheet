@@ -19,8 +19,8 @@ Upload **Bead Pattern Template.xlsx** to Google Drive and open it with **Google 
 
 1. Open the spreadsheet.
 2. Go to **Extensions → Apps Script**.
-3. Delete any existing code in the editor (for example `Code.gs`).
-4. Copy the contents of **bead-editor-template-script.js** from this repository and paste it into the editor.
+3. In the editor window, delete the default content (function { .... ). Copy the contents of **bead-editor-template-script.js** from this repository and paste it into the editor
+4. Rename the script from **Code.gs** to **Bead pattern editor**.
 5. Click **Save**.
 
 ---
