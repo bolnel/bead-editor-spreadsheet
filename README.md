@@ -58,10 +58,14 @@ A new menu named **Bead pattern** will appear in the top toolbar.
 The **Bead pattern** menu provides all main actions:
 
 ### Top-level actions
-- **Count + add letters** – outputs the count of each bead into Palette. Writes the letters for each color into Pattern
-- **Populate palette** – extracts new colors from Pattern into Palette. Run when you finished designing the pattern. Rows in Palette can be rearranged afterwards. Running this function again after design changes will add the colors that aren't in Palette yet.
-- **Clear pattern text** – removes letters from Pattern while keeping colors
-- **Swap colors** – Put the new colors as background in the Swapper column cells. Running this function will replace the original colors with the new ones
+- **Count + add letters** – counts each bead color: Pattern into Bead Count, Cylinder into Delica count (Palette). Writes the letters for each color into Pattern and Cylinder.
+- **Populate palette** – extracts new colors from Pattern and Cylinder into Palette. Run when you've finished designing the pattern. Rows in Palette can be rearranged afterwards. Running it again after design changes adds only the colors that aren't in Palette yet.
+- **Clear pattern text** – removes letters and borders from Pattern and Cylinder while keeping colors.
+- **Swap colors** – put the new colors as background in the Swapper column cells. Running this function replaces the original colors with the new ones in Pattern, Cylinder and Palette.
+
+### Cylinder-specific
+- **Copy from Pattern** – creates the Cylinder tab if it doesn't exist (17×15 px cells), copies the colors from Pattern, and marks column 60 with a red border.
+- **Count columns** – numbers the columns in the row below the grid, with every 5th number in bold.
 
 ### Tools (singular functions)
 - Set grid (5×5)
