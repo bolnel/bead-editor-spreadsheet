@@ -63,6 +63,8 @@ The **Bead pattern** menu provides all main actions:
 - **Clear pattern text** – removes letters and borders from Pattern and Cylinder while keeping colors.
 - **Swap colors** – put the new colors as background in the Swapper column cells. Running this function replaces the original colors with the new ones in Pattern, Cylinder and Palette.
 
+_Note: white cells are treated as empty. If your pattern uses white beads, use #fefefe or similar instead._
+
 ### Cylinder-specific
 - **Copy from Pattern** – creates the Cylinder tab if it doesn't exist (17×15 px cells), copies the colors from Pattern, and marks column 60 with a red border.
 - **Count columns** – numbers the columns in the row below the grid, with every 5th number in bold.
